@@ -14,3 +14,7 @@ def division(a, b):
 def potenciacion(a, b):
     resultado = a ** b
     return resultado
+def radicacion(numero):
+    import math
+    resultado = math.sqrt(numero)
+    return resultado
