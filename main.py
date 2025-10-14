@@ -18,3 +18,6 @@ def radicacion(numero):
     import math
     resultado = math.sqrt(numero)
     return resultado
+def porcentaje(numero, porcentaje):
+    resultado = (porcentaje / 100) * numero
+    return resultado
