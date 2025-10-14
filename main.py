@@ -24,3 +24,7 @@ def porcentaje(numero, porcentaje):
 def modulo(numerador, denominador):
     resultado = numerador % denominador
     return resultado
+def factorial(numero):
+    import math
+    resultado = math.factorial(numero)
+    return resultado
