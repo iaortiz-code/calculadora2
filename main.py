@@ -31,3 +31,9 @@ def factorial(numero):
 def promedio(lista):
     resultado = sum(lista) / len(lista)
     return resultado
+def cm_a_pulgadas(centimetros):
+    resultado = centimetros / 2.54
+    return resultado
+def celsius_a_fahrenheit(celsius):
+    resultado = (celsius * 9/5) + 32
+    return resultado
