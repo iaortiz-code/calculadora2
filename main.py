@@ -28,3 +28,6 @@ def factorial(numero):
     import math
     resultado = math.factorial(numero)
     return resultado
+def promedio(lista):
+    resultado = sum(lista) / len(lista)
+    return resultado
