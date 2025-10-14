@@ -11,3 +11,6 @@ def multiplicacion(a, b):
 def division(a, b):
     resultado = a / b
     return resultado
+def potenciacion(a, b):
+    resultado = a ** b
+    return resultado
