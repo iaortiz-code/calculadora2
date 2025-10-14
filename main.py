@@ -21,3 +21,6 @@ def radicacion(numero):
 def porcentaje(numero, porcentaje):
     resultado = (porcentaje / 100) * numero
     return resultado
+def modulo(numerador, denominador):
+    resultado = numerador % denominador
+    return resultado
